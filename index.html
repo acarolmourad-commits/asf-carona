@@ -2,9 +2,11 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ASF Carona — ASF</title>
-<meta name="description" content="Carona solidária para praias e eventos de surf">
+<meta name="description" content="Planejador local de carona para praias e eventos de surf">
 <link rel="canonical" href="https://carona.asf.surf/">
 <style>
 :root{--rosa:#ff4d8d;--roxo:#7b2ff7;--areia:#fff5ec;--mar:#00c2cb}
@@ -22,39 +24,46 @@ button{background:linear-gradient(90deg,var(--rosa),var(--roxo));color:#fff;bord
 button:hover{opacity:.85}
 input,select,textarea{padding:.5rem;border:1px solid #ddd;border-radius:10px;width:100%;margin:.3rem 0;font-size:1rem}
 .xp{position:fixed;bottom:1rem;right:1rem;background:#fff;border:2px solid var(--rosa);border-radius:24px;padding:.4rem 1rem;font-weight:bold;color:var(--roxo);box-shadow:0 4px 12px #0002;z-index:20}
-footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
+footer{text-align:center;padding:2rem;font-size:.8rem;color:#666}
+.notice{border:2px solid #3d1a76;line-height:1.55}.notice h2{color:#3d1a76} label{display:block;font-weight:600;margin-top:.5rem} button,nav a{min-height:44px} nav a{display:inline-flex;align-items:center} a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #3d1a76;outline-offset:3px}.draft{padding:.7rem 0;border-bottom:1px solid #ddd;overflow-wrap:anywhere}.draft button{margin-top:.5rem;background:#513097}#status-mural{margin-top:.6rem;color:#333} p,li{line-height:1.55}
+#device-note{margin:.8rem 0 1rem;padding:.9rem 1rem;background:#fff5ec;border-left:4px solid #be225a;border-radius:6px}
+button{background:linear-gradient(105deg,#b3195d,#6024c2);max-width:100%}
+header{background:linear-gradient(105deg,#b3195d,#6024c2)}
+input,select{min-width:0;max-width:100%;min-height:44px;border-color:#847789}
+input[type=datetime-local]{appearance:none}
+input,button,select,a{scroll-margin-top:40vh}
+@media(max-width:480px){.card{padding:1rem}nav{gap:.25rem;padding:.4rem}nav a{padding:.15rem .45rem}main{padding:0 .75rem}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"ASF Carona","url":"https://carona.asf.surf/","applicationCategory":"SportsApplication","operatingSystem":"Web","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"ASF — Associação Surf Feminino","url":"https://asf.surf/"}}
 </script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="ASF Carona — ASF">
-<meta property="og:description" content="Carona solidária para praias e eventos de surf">
+<meta property="og:description" content="Planejador local de carona para praias e eventos de surf">
 <meta property="og:url" content="https://carona.asf.surf/">
 <meta property="og:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-carona.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://acarolmourad-commits.github.io/thumbnails/asf-carona.jpg">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1643806355443576" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="https://asf.surf/asf-standard.css?v=20261209">
-<script src="https://asf.surf/asf-standard.js?v=20261209" defer></script>
 </head>
 <body class="asf-standard" data-asf-layout="app" data-asf-theme="20261209" data-asf-app="carona">
-<header><h1>🚗 ASF Carona</h1><p>Carona solidária para praias e eventos de surf</p></header>
+<header><h1>🚗 ASF Carona</h1><p>Planejador local de carona para praias e eventos de surf</p></header>
 
+<nav aria-label="Rede ASF"><a href="https://asf.surf/">ASF App</a><a href="https://asf.surf/guia-apps.html">Guia de apps</a><a href="https://comunidade.asf.surf/">Comunidade</a><a href="https://mapa.asf.surf/">Mapa</a><a href="https://diario.asf.surf/">Diário</a><a href="https://sos.asf.surf/">SOS</a></nav>
 <main>
+<div class="card notice" role="note"><h2>Planejamento privado de carona</h2><p>O mural está pausado neste aplicativo. Seus rascunhos ficam neste navegador. O app não publica rotas, não envia avisos e não reserva vagas. Combine a viagem em particular com alguém de confiança.</p></div>
 <div class="card"><h2>💜 Por que a ASF Carona existe</h2>
-<p>Muitas manas moram longe do litoral e deixam de surfar por falta de transporte. A carona solidária conecta quem <b>tem vaga no carro</b> com quem <b>precisa de um lugar nele</b> — dividindo custos, fortalecendo a comunidade e enchendo o pico de mulheres. Juntas, ninguém fica em casa. 🌊</p></div>
+<p>Muitas manas moram longe do litoral e deixam de surfar por falta de transporte. A carona solidária pode ajudar a dividir custos e fortalecer a comunidade. Use o planejador para organizar uma possível viagem, sem divulgar sua rota a desconhecidas ou supor que há uma vaga confirmada.</p></div>
 
 <div class="card"><h2>📋 Como funciona</h2>
-<p><b>1.</b> Cadastre abaixo sua <b>oferta</b> ou <b>pedido</b> de carona, com origem, destino, data e seu WhatsApp.</p>
-<p><b>2.</b> Veja o <b>mural compartilhado</b> de caronas ativas e encontre uma mana na sua rota — ou publique a sua na planilha da comunidade (instruções abaixo).</p>
-<p><b>3.</b> Toque em <b>"Chamar no WhatsApp"</b> para combinar diretamente com ela.</p>
-<p><b>4.</b> Depois do rolê, registre no <a href="https://diario.asf.surf/">ASF Diário</a> e conte para a <a href="https://comunidade.asf.surf/">Comunidade</a>! 💜</p></div>
+<p><b>1.</b> Escolha o tipo de carona e indique apenas cidade/praia, data aproximada, vagas e custo opcional.</p>
+<p><b>2.</b> Salve seu rascunho local. Nenhuma informação será enviada pelo formulário.</p>
+<p><b>3.</b> Confirme a carona por um canal privado e somente com uma pessoa de confiança.</p>
+<p><b>4.</b> Depois do rolê, registre no <a href="https://diario.asf.surf/">ASF Diário</a> se quiser, sem divulgar dados de outras pessoas. 💜</p></div>
 
-<div class="card"><h2>🗺️ Rotas mais pedidas</h2>
-<p>Toque numa rota para preencher o formulário automaticamente — depois é só colocar data e WhatsApp:</p>
+<div class="card"><h2>🗺️ Exemplos de rota</h2>
+<p>Escolha um exemplo fictício para preencher o formulário, depois ajuste conforme sua necessidade:</p>
 <div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem">
 <button onclick="rota('São José dos Campos','Ubatuba — Praia Grande')">SJC → Ubatuba</button>
 <button onclick="rota('São Paulo','Maresias')">SP → Maresias</button>
@@ -63,42 +72,27 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <button onclick="rota('Rio de Janeiro','Saquarema')">Rio → Saquarema</button>
 <button onclick="rota('Florianópolis','Praia da Joaquina')">Floripa → Joaquina</button>
 </div>
-<p style="font-size:.8rem;color:#888;margin-top:.5rem">Sua rota não está aqui? Publique mesmo assim — outras manas da sua cidade podem estar esperando exatamente por ela!</p></div>
+<p style="font-size:.8rem;color:#666;margin-top:.5rem">Sua rota não está aqui? Digite a cidade e a praia. Nenhum exemplo representa uma vaga real.</p></div>
 
-<div class="card"><h2>🙋‍♀️ Oferecer ou pedir carona</h2>
-<select id="tipo"><option>Ofereço carona</option><option>Procuro carona</option></select>
-<input id="de" placeholder="Saindo de... (bairro/cidade)">
-<input id="para" placeholder="Para... (praia/evento)">
-<input id="quando" type="datetime-local">
-<div style="display:flex;gap:.5rem">
-<input id="vagas" type="number" min="1" max="8" placeholder="Vagas" style="flex:1">
-<input id="custo" placeholder="R$/pessoa (opcional)" style="flex:2">
-</div>
-<input id="zap" placeholder="WhatsApp com DDD (ex: 12998765432)">
-<button onclick="pub()">Publicar carona (+10 XP)</button></div>
+<div class="card"><h2>Organizar uma possível carona</h2>
+<p id="device-note"><strong>Usa um aparelho compartilhado?</strong> Quem usa o mesmo perfil do navegador pode ver seus rascunhos. Evite salvá-los nesse aparelho. Informe apenas cidade ou praia, sem telefone nem endereço completo.</p>
+<form id="planner" aria-describedby="device-note" autocomplete="off">
+<label for="tipo">Tipo</label><select id="tipo"><option>Ofereço carona</option><option>Procuro carona</option></select>
+<label for="de">Cidade de origem (sem endereço)</label><input id="de" placeholder="Cidade" maxlength="100" required autocomplete="off">
+<label for="para">Destino aproximado (cidade ou praia)</label><input id="para" placeholder="Praia ou cidade" maxlength="100" required autocomplete="off">
+<label for="quando">Data e hora (opcional)</label><input id="quando" type="datetime-local">
+<label for="vagas">Vagas previstas (opcional)</label><input id="vagas" type="number" min="1" max="8">
+<label for="custo">Custo por pessoa (R$, opcional)</label><input id="custo" type="number" min="0" step="0.01" inputmode="decimal">
+<button type="submit">Salvar rascunho neste navegador</button></form>
+<p id="status-mural" role="status" aria-live="polite">Mural pausado no aplicativo. Nenhuma vaga será confirmada.</p></div>
 
-<div class="card"><h2>🔍 Filtrar caronas</h2>
-<input id="filtro" placeholder="Filtrar por cidade ou praia..." oninput="render()"></div>
+<div class="card"><h2>Seus rascunhos locais</h2><p>Depois da viagem, use o botão “Remover este rascunho”. A remoção vale apenas para este navegador.</p><label for="filtro">Filtrar por cidade ou praia</label><input id="filtro" placeholder="Digite uma cidade..." autocomplete="off"><div id="lista"></div></div>
 
-<div class="card"><h2>🤝 Onde conectar com mais manas</h2>
-<p>O mural aqui é local, então use as outras portas do ecossistema para aumentar seu alcance:</p>
-<ul style="padding-left:1.2rem;margin-top:.4rem">
-<li>💬 <a href="https://comunidade.asf.surf/"><b>Comunidade ASF</b></a> — cole sua carona no grupo e receba respostas em tempo real.</li>
-<li>📅 <a href="https://asf.surf/"><b>ASF Eventos</b></a> — eventos oficiais sempre têm tópico de caronas; é o melhor momento de achar grupo.</li>
-<li>👯‍♀️ <a href="https://parceiras.asf.surf/"><b>ASF Parceiras</b></a> — encontre uma parceira fixa de sessão e combinem caronas semanais.</li>
-<li>🗺️ <a href="https://mapa.asf.surf/"><b>ASF Mapa</b></a> — veja picos e pontos de encontro perto de você.</li>
-</ul></div>
-
-<div class="card"><h2>🚙 Caronas ativas — mural compartilhado</h2>
-<p id="status-mural" style="font-size:.85rem;color:#888">Carregando mural da comunidade…</p>
-<div id="lista"></div></div>
-
-<div class="card"><h2>📣 Publicar no mural compartilhado</h2>
-<p>O mural acima é <b>compartilhado entre todas as manas</b> — o que uma publica, todas veem. Para incluir a sua:</p>
-<p><b>1.</b> Abra o <a href="https://docs.google.com/spreadsheets/d/1n-Fqe3As-uGUKkFi1e8JKHLa8uBzjGhEYk1BoWlQOBg/edit" target="_blank" rel="noopener"><b>Mural ASF Carona (planilha)</b></a> — não precisa de login, o link já dá acesso de edição.</p>
-<p><b>2.</b> Preencha uma linha nova: <b>tipo</b> (Ofereço carona / Procuro carona), <b>de</b>, <b>para</b>, <b>quando</b>, <b>vagas</b>, <b>custo</b> (R$/pessoa) e seu <b>WhatsApp com DDD</b>.</p>
-<p><b>3.</b> Volte aqui e atualize a página — sua carona aparece no mural! 🌊</p>
-<p style="font-size:.85rem;color:#777;margin-top:.4rem">Regras do mural: só mulheres, sem preços abusivos, apague sua linha quando a carona passar. Moderação feita pela equipe ASF.</p></div>
+<div class="card"><h2>Conheça a rede ASF</h2><p>Recursos oficiais para planejar o surf, sem publicar sua rota:</p><ul style="padding-left:1.2rem;margin-top:.4rem">
+<li><a href="https://comunidade.asf.surf/">Comunidade ASF</a> — espaços da comunidade; proteja seus dados pessoais.</li>
+<li><a href="https://asf.surf/">ASF App</a> — eventos e informações oficiais.</li>
+<li><a href="https://parceiras.asf.surf/">ASF Parceiras</a> — recurso de planejamento; não comprova encontros.</li>
+<li><a href="https://mapa.asf.surf/">ASF Mapa</a> — consulte picos e regiões.</li></ul></div>
 
 <div class="card"><h2>⛽ Dividindo os custos</h2>
 <p>Carona solidária não é transporte gratuito nem lucro: é <b>divisão justa</b>. Uma referência simples:</p>
@@ -108,10 +102,10 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <div class="card"><h2>🛡️ Segurança das manas</h2>
 <ul style="padding-left:1.2rem">
 <li><b>Só entre mulheres:</b> a ASF Carona é um espaço de conexão feminina — respeite esse propósito.</li>
-<li><b>Converse antes:</b> chame no WhatsApp, veja o perfil e, se possível, faça uma videochamada rápida.</li>
+<li><b>Converse antes:</b> combine pelo contato privado que você já conhece; confirme identidade e disponibilidade.</li>
 <li><b>Ponto de encontro público:</b> combinem em local movimentado (posto, mercado, estação).</li>
 <li><b>Compartilhe sua rota:</b> envie localização em tempo real para alguém de confiança durante a viagem.</li>
-<li><b>Avise a comunidade:</b> poste na <a href="https://comunidade.asf.surf/">Comunidade</a> quem vai com quem — a rede cuida da rede.</li>
+<li><b>Mantenha contato:</b> avise alguém de confiança em mensagem privada, sem expor itinerários em grupos abertos.</li>
 <li><b>Intuição vale ouro:</b> se algo parecer errado, cancele sem cerimônia. Sua segurança vem primeiro. Em emergência, use o <a href="https://sos.asf.surf/">ASF SOS</a>.</li>
 </ul></div>
 
@@ -127,36 +121,37 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <li>Chegue no horário — a maré não espera, e a mana também não deveria.</li>
 <li>Pague a parte combinada sem que precisem cobrar (PIX na chegada é o combinado clássico).</li>
 <li>Ajude a carregar pranchas e deixe o carro como encontrou.</li>
-<li>Agradeceu? Registre no <a href="https://diario.asf.surf/">Diário</a> e indique a mana na <a href="https://comunidade.asf.surf/">Comunidade</a> — reputação boa viaja longe! ✨</li>
+<li>Agradeceu? Registre no <a href="https://diario.asf.surf/">Diário</a> apenas o que for seu para compartilhar. ✨</li>
 </ul></div>
 
-<div class="card"><p>Veja eventos com caronas no <a href='https://asf.surf/'>ASF Eventos</a> e combine com suas <a href='https://parceiras.asf.surf/'>ASF Parceiras</a>.</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
+<div class="card"><p>Consulte eventos no <a href='https://asf.surf/'>ASF App</a>. Nenhum evento ou encontro é confirmado por este planejador.</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Conheça também o <a href="https://ranking.asf.surf/">ASF Ranking</a>; o planejador não envia pontuação. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
 </main>
-<div class="xp">⭐ XP: <span id="xp">0</span></div>
 <footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://asf.surf/">hub</a> · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
-const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
-function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
-document.getElementById('xp').textContent=XP();
-const SHEET='https://docs.google.com/spreadsheets/d/1n-Fqe3As-uGUKkFi1e8JKHLa8uBzjGhEYk1BoWlQOBg/gviz/tq?tqx=out:csv';
-const seed=[{tipo:'Ofereço carona',de:'São José dos Campos',para:'Ubatuba — Praia Grande',quando:'sáb 6h',vagas:'3',custo:'40',zap:''},{tipo:'Procuro carona',de:'Caraguá centro',para:'Maresias',quando:'dom 7h',vagas:'1',custo:'',zap:''}];
-let SHARED=[];
-function esc(s){const d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
-function parseCSV(t){const rows=[];let row=[],cur='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){cur+='"';i++;}else q=false;}else cur+=c;}else if(c==='"')q=true;else if(c===','){row.push(cur);cur='';}else if(c==='\n'){row.push(cur);rows.push(row);row=[];cur='';}else if(c!=='\r')cur+=c;}row.push(cur);rows.push(row);return rows;}
-function getLocal(){return JSON.parse(localStorage.getItem('asf_caronas')||'[]');}
-function getList(){return [...getLocal(),...SHARED];}
-async function loadShared(){try{const r=await fetch(SHEET);const t=await r.text();const rows=parseCSV(t).slice(1).filter(r=>r[0]&&r[1]);SHARED=rows.map(r=>({tipo:r[0],de:r[1],para:r[2],quando:r[3]||'a combinar',vagas:r[4]||'',custo:r[5]||'',zap:(r[6]||'').replace(/\D/g,'')}));document.getElementById('status-mural').innerHTML='🌐 <b>'+SHARED.length+'</b> carona(s) no mural da comunidade'+(getLocal().length?' + <b>'+getLocal().length+'</b> sua(s)':'' )+'.';}catch(e){SHARED=seed;document.getElementById('status-mural').textContent='Mural compartilhado indisponível no momento — mostrando exemplos locais.';}render();}
-function rota(d,p){document.getElementById('de').value=d;document.getElementById('para').value=p;document.getElementById('quando').focus();window.scrollTo(0,document.getElementById('tipo').offsetTop-120);}
-function del(i){const l=getLocal();l.splice(i,1);localStorage.setItem('asf_caronas',JSON.stringify(l));loadShared();}
-function render(){const f=(document.getElementById('filtro').value||'').toLowerCase();const nl=getLocal().length;const l=getList().filter(c=>!f||(c.de+' '+c.para).toLowerCase().includes(f));
-document.getElementById('lista').innerHTML=l.length?l.map((c,idx)=>{const when=c.quando&&c.quando.includes('T')?new Date(c.quando).toLocaleString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):c.quando;const zap=c.zap?`<br><a href="https://wa.me/55${c.zap.replace(/\D/g,'')}?text=${encodeURIComponent('Oi mana! Vi sua carona no ASF Carona: '+c.de+' → '+c.para+'. Ainda tem vaga? 🌊')}" target="_blank" rel="noopener"><button style="margin-top:.4rem;padding:.35rem .9rem;font-size:.85rem">💬 Chamar no WhatsApp</button></a>`:'';const delbtn=idx<nl?` <a href='#' onclick='del(${idx});return false' style='font-size:.75rem;color:#c2185b'>remover</a>`:'';return `<p>${c.tipo==='Ofereço carona'?'🚗':'🙋‍♀️'} <b>${esc(c.de)} → ${esc(c.para)}</b>${delbtn}<br><small>🕐 ${esc(when)||'a combinar'}${c.vagas?' · 👥 '+esc(c.vagas)+' vaga(s)':''}${c.custo?' · ⛽ R$ '+esc(c.custo)+'/pessoa':''}</small>${zap}</p><hr>`;}).join(''):'<p style="color:#888">Nenhuma carona encontrada para esse filtro. Seja a primeira a publicar! 💜</p>';}
-function pub(){const c={tipo:document.getElementById('tipo').value,de:document.getElementById('de').value.trim(),para:document.getElementById('para').value.trim(),quando:document.getElementById('quando').value||'a combinar',vagas:document.getElementById('vagas').value,custo:document.getElementById('custo').value.replace(/\D/g,''),zap:document.getElementById('zap').value.replace(/\D/g,'')};if(!c.de||!c.para)return;const l=getLocal();l.unshift(c);localStorage.setItem('asf_caronas',JSON.stringify(l));['de','para','quando','vagas','custo','zap'].forEach(id=>document.getElementById(id).value='');addXP(10);document.getElementById('status-mural').innerHTML='✅ Carona salva aqui! Para que <b>todas as manas</b> vejam, publique também no <a href="https://docs.google.com/spreadsheets/d/1n-Fqe3As-uGUKkFi1e8JKHLa8uBzjGhEYk1BoWlQOBg/edit" target="_blank" rel="noopener">mural compartilhado</a> (passo a passo abaixo).';render();}
-loadShared();
+'use strict';
+const KEY='asf_carona_rascunhos_v2';
+let available=true;
+const $=id=>document.getElementById(id);
+let drafts=[];
+try { const loaded=JSON.parse(localStorage.getItem(KEY)||'[]'); if(Array.isArray(loaded)) drafts=loaded.filter(x=>x&&typeof x.de==='string'&&typeof x.para==='string').map(({tipo,de,para,quando,vagas,custo})=>({tipo,de,para,quando,vagas,custo})); } catch { available=false; }
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(drafts));available=true;}catch{available=false;}}
+function showStatus(msg){$('status-mural').textContent=msg;}
+function rota(d,p){$('de').value=d;$('para').value=p;$('quando').focus();}
+function del(i){drafts.splice(i,1);persist();showStatus(available?'Rascunho removido deste navegador.':'Rascunho removido somente desta sessão.');render();$('filtro').focus();}
+function render(){const f=$('filtro').value.toLowerCase().trim(), root=$('lista');root.replaceChildren();let shown=0;
+drafts.forEach((c,i)=>{if(f&&!((c.de+' '+c.para).toLowerCase().includes(f)))return;shown++;
+const row=document.createElement('div');row.className='draft';
+const title=document.createElement('strong');title.textContent=c.tipo+': '+c.de+' → '+c.para;row.append(title);
+const info=document.createElement('p');const past=c.quando&&new Date(c.quando).getTime()<Date.now();const when=c.quando&&!isNaN(new Date(c.quando).getTime())?new Date(c.quando).toLocaleString('pt-BR'):'Sem data definida';
+info.textContent=(past?'Data passada · ':'Rascunho sem confirmação · ')+when+(c.vagas?' · '+c.vagas+' vaga(s) prevista(s)':'')+(c.custo!==''&&c.custo!=null?' · R$ '+c.custo+'/pessoa':'');row.append(info);
+const btn=document.createElement('button');btn.type='button';btn.textContent='Remover este rascunho';btn.setAttribute('aria-label','Remover este rascunho '+(i+1)+' de '+c.de+' para '+c.para);btn.addEventListener('click',()=>del(i));row.append(btn);root.append(row);});
+if(!shown){const p=document.createElement('p');p.textContent='Nenhum rascunho local encontrado.';root.append(p);}}
+$('planner').addEventListener('submit',e=>{e.preventDefault();const de=$('de').value.trim(),para=$('para').value.trim();if(!de||!para){showStatus('Preencha cidade de origem e destino.');return;}drafts.unshift({tipo:$('tipo').value,de,para,quando:$('quando').value,vagas:$('vagas').value,custo:$('custo').value});persist();e.target.reset();showStatus(available?'Rascunho salvo apenas neste navegador. Nenhuma pessoa foi avisada.':'Armazenamento indisponível. Rascunho temporário, somente nesta sessão.');render();});
+$('filtro').addEventListener('input',render);render();
 </script>
 
 <!-- ASF LGPD footer -->
 <footer style="margin-top:40px;padding:16px;text-align:center;font-size:12px;opacity:.75"><a href="https://asf.surf/privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a> · <a href="https://asf.surf/cookies.html" target="_blank" rel="noopener">Política de Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" target="_blank" rel="noopener">Termos de Uso</a> · ASF — Associação de Surf Feminino</footer>
-<script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
