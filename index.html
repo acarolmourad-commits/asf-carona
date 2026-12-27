@@ -31,7 +31,8 @@ button{background:linear-gradient(105deg,#b3195d,#6024c2);max-width:100%}
 header{background:linear-gradient(105deg,#b3195d,#6024c2)}
 input,select{min-width:0;max-width:100%;min-height:44px;border-color:#847789}
 input[type=datetime-local]{appearance:none}
-input,button,select,a{scroll-margin-top:40vh}
+input,button,select,a,section[id],div[id]{scroll-margin-top:40vh}
+.quick-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}.quick-nav a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .8rem;border-radius:20px;border:1px solid #b3195d;color:#6024c2;font-weight:600;text-decoration:none}.quick-nav a:first-child{background:#6024c2;color:#fff}.faq details{border-top:1px solid #ddd;padding:.65rem 0}.faq summary{cursor:pointer;font-weight:600;color:#3d1a76;min-height:44px;display:list-item;padding:.6rem 0}.faq summary:focus-visible{outline:3px solid #3d1a76;outline-offset:3px}
 @media(max-width:480px){.card{padding:1rem}nav{gap:.25rem;padding:.4rem}nav a{padding:.15rem .45rem}main{padding:0 .75rem}}
 </style>
 <script type="application/ld+json">
@@ -52,7 +53,7 @@ input,button,select,a{scroll-margin-top:40vh}
 
 <nav aria-label="Rede ASF"><a href="https://asf.surf/">ASF App</a><a href="https://asf.surf/guia-apps.html">Guia de apps</a><a href="https://comunidade.asf.surf/">Comunidade</a><a href="https://mapa.asf.surf/">Mapa</a><a href="https://diario.asf.surf/">Diário</a><a href="https://sos.asf.surf/">SOS</a></nav>
 <main>
-<div class="card notice" role="note"><h2>Planejamento privado de carona</h2><p>O mural está pausado neste aplicativo. Seus rascunhos ficam neste navegador. O app não publica rotas, não envia avisos e não reserva vagas. Combine a viagem em particular com alguém de confiança.</p></div>
+<div class="card notice" role="note"><h2>Planejamento privado de carona</h2><p>O mural está pausado neste aplicativo. Seus rascunhos ficam neste navegador. O app não publica rotas, não envia avisos e não reserva vagas. Combine a viagem em particular com alguém de confiança.</p><div class="quick-nav" aria-label="Atalhos do planejador"><a href="#organizar">Organizar carona</a><a href="#rascunhos">Meus rascunhos</a><a href="#rateio">Dividir custos</a><a href="https://previsao.asf.surf/">Consultar previsão</a><a href="#duvidas">Dúvidas</a></div></div>
 <div class="card"><h2>💜 Por que a ASF Carona existe</h2>
 <p>Muitas manas moram longe do litoral e deixam de surfar por falta de transporte. A carona solidária pode ajudar a dividir custos e fortalecer a comunidade. Use o planejador para organizar uma possível viagem, sem divulgar sua rota a desconhecidas ou supor que há uma vaga confirmada.</p></div>
 
@@ -74,7 +75,7 @@ input,button,select,a{scroll-margin-top:40vh}
 </div>
 <p style="font-size:.8rem;color:#666;margin-top:.5rem">Sua rota não está aqui? Digite a cidade e a praia. Nenhum exemplo representa uma vaga real.</p></div>
 
-<div class="card"><h2>Organizar uma possível carona</h2>
+<div class="card" id="organizar"><h2>Organizar uma possível carona</h2>
 <p id="device-note"><strong>Usa um aparelho compartilhado?</strong> Quem usa o mesmo perfil do navegador pode ver seus rascunhos. Evite salvá-los nesse aparelho. Informe apenas cidade ou praia, sem telefone nem endereço completo.</p>
 <form id="planner" aria-describedby="device-note" autocomplete="off">
 <label for="tipo">Tipo</label><select id="tipo"><option>Ofereço carona</option><option>Procuro carona</option></select>
@@ -86,17 +87,18 @@ input,button,select,a{scroll-margin-top:40vh}
 <button type="submit">Salvar rascunho neste navegador</button></form>
 <p id="status-mural" role="status" aria-live="polite">Mural pausado no aplicativo. Nenhuma vaga será confirmada.</p></div>
 
-<div class="card"><h2>Seus rascunhos locais</h2><p>Depois da viagem, use o botão “Remover este rascunho”. A remoção vale apenas para este navegador.</p><label for="filtro">Filtrar por cidade ou praia</label><input id="filtro" placeholder="Digite uma cidade..." autocomplete="off"><div id="lista"></div></div>
+<div class="card" id="rascunhos"><h2>Seus rascunhos locais</h2><p>Depois da viagem, use o botão “Remover este rascunho”. A remoção vale apenas para este navegador.</p><label for="filtro">Filtrar por cidade ou praia</label><input id="filtro" placeholder="Digite uma cidade..." autocomplete="off"><div id="lista"></div></div>
 
 <div class="card"><h2>Conheça a rede ASF</h2><p>Recursos oficiais para planejar o surf, sem publicar sua rota:</p><ul style="padding-left:1.2rem;margin-top:.4rem">
 <li><a href="https://comunidade.asf.surf/">Comunidade ASF</a> — espaços da comunidade; proteja seus dados pessoais.</li>
 <li><a href="https://asf.surf/">ASF App</a> — eventos e informações oficiais.</li>
 <li><a href="https://parceiras.asf.surf/">ASF Parceiras</a> — recurso de planejamento; não comprova encontros.</li>
-<li><a href="https://mapa.asf.surf/">ASF Mapa</a> — consulte picos e regiões.</li></ul></div>
+<li><a href="https://mapa.asf.surf/">ASF Mapa</a> — consulte picos e regiões.</li><li><a href="https://previsao.asf.surf/">ASF Previsão</a> — consulte ondas, vento e condições antes de combinar a viagem.</li></ul></div>
 
-<div class="card"><h2>⛽ Dividindo os custos</h2>
+<div class="card" id="rateio"><h2>⛽ Dividindo os custos</h2>
 <p>Carona solidária não é transporte gratuito nem lucro: é <b>divisão justa</b>. Uma referência simples:</p>
 <p style="margin-top:.4rem"><b>Custo por pessoa ≈ (combustível + pedágios) ÷ número de ocupantes</b></p>
+<p>Exemplo fictício: R$ 120 de combustível e pedágios divididos entre quatro ocupantes custa R$ 30 por pessoa. Não é cotação nem cobrança do aplicativo.</p>
 <p style="font-size:.85rem;color:#777;margin-top:.4rem">Combine o valor <b>antes</b> da viagem para evitar mal-entendidos. Quem oferece o carro também paga sua parte — a carona é solidária, não um serviço.</p></div>
 
 <div class="card"><h2>🛡️ Segurança das manas</h2>
@@ -124,6 +126,7 @@ input,button,select,a{scroll-margin-top:40vh}
 <li>Agradeceu? Registre no <a href="https://diario.asf.surf/">Diário</a> apenas o que for seu para compartilhar. ✨</li>
 </ul></div>
 
+<section class="card faq" id="duvidas" aria-labelledby="faq-title"><h2 id="faq-title">Perguntas frequentes</h2><details><summary>O aplicativo encontra pessoas ou vagas reais?</summary><p>Não. É apenas um planejador individual, sem mural público, mensagens, reservas ou correspondência de pessoas. Combine uma carona por canal privado com alguém de confiança.</p></details><details><summary>Onde meus rascunhos ficam salvos?</summary><p>Somente no perfil do navegador que você está usando. Não existe sincronização entre dispositivos. Evite salvar em aparelhos compartilhados e nunca informe telefone ou endereço completo.</p></details><details><summary>Como combinar o valor?</summary><p>Use o exemplo de rateio para estimar combustível e pedágios; confirme a divisão diretamente com as pessoas antes da viagem. O app não recebe pagamentos.</p></details><details><summary>Como planejar as condições do mar?</summary><p>Consulte <a href="https://previsao.asf.surf/">ASF Previsão</a> antes de sair; confira as condições locais e orientações de segurança ao chegar.</p></details></section>
 <div class="card"><p>Consulte eventos no <a href='https://asf.surf/'>ASF App</a>. Nenhum evento ou encontro é confirmado por este planejador.</p></div>
 <div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Conheça também o <a href="https://ranking.asf.surf/">ASF Ranking</a>; o planejador não envia pontuação. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
 </main>
